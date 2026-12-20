@@ -72,4 +72,4 @@ Add-AppxPackage -Register "C:\Program Files\PhiBridge\AppxManifest.xml" -Externa
 
 ## License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0) (see [LICENSE](LICENSE)).
